@@ -4,11 +4,11 @@ import { RouterLink, RouterView } from "vue-router";
 <template>
   <div>
     <nav
-      class="w-full z-20 flex shrink-0 grow-0 justify-around gap-5 border-t border-gray-200 bg-white/50 p-2.5 shadow-lg backdrop-blur-lg dark:border-gray-200 dark:bg-white/50 fixed bottom-0 min-h-[auto] min-w-[64px] rounded-lg rounded-t-none"
+      class="w-full z-50 flex shrink-0 grow-0 justify-around gap-2 sm:gap-4 border-t border-gray-200 bg-white/80 p-2 sm:p-2.5 shadow-2xl backdrop-blur-xl dark:border-gray-200 dark:bg-white/80 fixed bottom-0 min-h-[auto] min-w-[64px] rounded-t-2xl"
     >
       <RouterLink
         to="/"
-        class="flex aspect-square min-h-[32px] w-16 flex-col items-center justify-center gap-1 rounded-md p-1.5 color-custom-1 hover:bg-custom-4 dark:color-custom-1 dark:hover:bg-custom-4"
+        class="flex aspect-square min-h-[32px] w-14 sm:w-16 flex-col items-center justify-center gap-1 rounded-xl p-1.5 color-custom-1 hover:bg-custom-4/50 dark:color-custom-1 dark:hover:bg-custom-4/50 transition-all duration-300"
       >
         <!-- HeroIcon - User -->
         <svg
@@ -17,7 +17,7 @@ import { RouterLink, RouterView } from "vue-router";
           viewBox="0 0 24 24"
           stroke-width="1.5"
           stroke="currentColor"
-          class="w-6 h-6 shrink-0"
+          class="w-5 h-5 sm:w-6 sm:h-6 shrink-0"
         >
           <path
             stroke-linecap="round"
@@ -26,12 +26,12 @@ import { RouterLink, RouterView } from "vue-router";
           />
         </svg>
 
-        <small class="text-center text-xs font-medium"> Profile </small>
+        <small class="text-center text-[10px] sm:text-xs font-medium"> Profile </small>
       </RouterLink>
 
       <RouterLink
         to="/surah"
-        class="flex aspect-square min-h-[32px] w-16 flex-col items-center justify-center gap-1 rounded-md p-1.5 color-custom-1 hover:bg-custom-4 dark:color-custom-1 dark:hover:bg-custom-4"
+        class="flex aspect-square min-h-[32px] w-14 sm:w-16 flex-col items-center justify-center gap-1 rounded-xl p-1.5 color-custom-1 hover:bg-custom-4/50 dark:color-custom-1 dark:hover:bg-custom-4/50 transition-all duration-300"
       >
         <!-- HeroIcon - Chart Bar -->
         <svg
@@ -40,7 +40,7 @@ import { RouterLink, RouterView } from "vue-router";
           viewBox="0 0 24 24"
           stroke-width="1.5"
           stroke="currentColor"
-          class="w-6 h-6 shrink-0"
+          class="w-5 h-5 sm:w-6 sm:h-6 shrink-0"
         >
           <path
             stroke-linecap="round"
@@ -49,12 +49,12 @@ import { RouterLink, RouterView } from "vue-router";
           />
         </svg>
 
-        <small class="text-center text-xs font-medium"> Surah </small>
+        <small class="text-center text-[10px] sm:text-xs font-medium"> Surah </small>
       </RouterLink>
 
       <a
         href="#settings"
-        class="flex aspect-square min-h-[32px] w-16 flex-col items-center justify-center gap-1 rounded-md p-1.5 text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-slate-800"
+        class="flex aspect-square min-h-[32px] w-14 sm:w-16 flex-col items-center justify-center gap-1 rounded-xl p-1.5 text-gray-700 hover:bg-gray-100/50 dark:text-gray-400 dark:hover:bg-slate-800/50 transition-all duration-300"
       >
         <!-- HeroIcon - Cog-6-tooth -->
         <svg
@@ -63,7 +63,7 @@ import { RouterLink, RouterView } from "vue-router";
           viewBox="0 0 24 24"
           stroke-width="1.5"
           stroke="currentColor"
-          class="w-6 h-6 shrink-0"
+          class="w-5 h-5 sm:w-6 sm:h-6 shrink-0"
         >
           <path
             stroke-linecap="round"
@@ -77,7 +77,7 @@ import { RouterLink, RouterView } from "vue-router";
           />
         </svg>
 
-        <small class="text-center text-xs font-medium"> Settings </small>
+        <small class="text-center text-[10px] sm:text-xs font-medium"> Settings </small>
       </a>
     </nav>
     <RouterView />
@@ -85,12 +85,15 @@ import { RouterLink, RouterView } from "vue-router";
 </template>
 <style scoped>
 nav a.router-link-exact-active {
-  background-color: #4a55a2 !important;
-  color: #c5dff8 !important;
+  background: linear-gradient(135deg, #4a55a2 0%, #655DBB 100%) !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 85, 162, 0.3);
 }
 
 nav a.router-link-exact-active:hover {
-  background-color: #a0bfe0 !important;
-  color: #4a55a2 !important;
+  background: linear-gradient(135deg, #655DBB 0%, #4a55a2 100%) !important;
+  color: #ffffff !important;
+  transform: translateY(-4px);
 }
 </style>
